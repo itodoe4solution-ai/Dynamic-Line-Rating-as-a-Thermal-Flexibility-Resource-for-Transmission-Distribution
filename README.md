@@ -173,7 +173,6 @@ If you use this repository, please cite the associated manuscript after publicat
 
 - Emmanuel Samson Itodo
 - Jiashen Teh (corresponding author)
-- Ching-Ming Lai
 
 ## License and third-party material
 
